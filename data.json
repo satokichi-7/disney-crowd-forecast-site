@@ -1,106 +1,36 @@
 {
-  "generated_at": "2026-12-19T23:58:00.877548",
+  "generated_at": "2026-12-21T00:36:20.782761",
   "parks": {
     "TDL": [
-      {
-        "date": "2026-12-19",
-        "day": 19,
-        "weekday": 5,
-        "weekday_label": "土",
-        "has_data": true,
-        "score": 72.8,
-        "grade": "serious",
-        "label": "やや混み",
-        "bg": "#ec835a",
-        "text": "#241f14",
-        "dots": 3,
-        "weather_icon": "☁️",
-        "mood_icon": "mood-serious",
-        "short_label": "混み",
-        "factors": [
-          {
-            "label": "週末",
-            "direction": "up",
-            "weight": 20.0
-          },
-          {
-            "label": "話題のイベント・グッズ告知",
-            "direction": "up",
-            "weight": 10.84
-          },
-          {
-            "label": "天気(くもり)",
-            "direction": "down",
-            "weight": -8.08
-          }
-        ],
-        "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 10.84}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -8.08}]",
-        "factors_text": "週末、話題のイベント・グッズ告知、天気(くもり)"
-      },
-      {
-        "date": "2026-12-20",
-        "day": 20,
-        "weekday": 6,
-        "weekday_label": "日",
-        "has_data": true,
-        "score": 59.8,
-        "grade": "serious",
-        "label": "やや混み",
-        "bg": "#ec835a",
-        "text": "#241f14",
-        "dots": 3,
-        "weather_icon": "🌧️",
-        "mood_icon": "mood-serious",
-        "short_label": "混み",
-        "factors": [
-          {
-            "label": "週末",
-            "direction": "up",
-            "weight": 20.0
-          },
-          {
-            "label": "天気(雨)",
-            "direction": "down",
-            "weight": -19.93
-          },
-          {
-            "label": "話題のイベント・グッズ告知",
-            "direction": "up",
-            "weight": 9.72
-          }
-        ],
-        "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"天気(雨)\", \"direction\": \"down\", \"weight\": -19.93}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 9.72}]",
-        "factors_text": "週末、天気(雨)、話題のイベント・グッズ告知"
-      },
       {
         "date": "2026-12-21",
         "day": 21,
         "weekday": 0,
         "weekday_label": "月",
         "has_data": true,
-        "score": 43.9,
+        "score": 52.7,
         "grade": "warning",
         "label": "ふつう",
         "bg": "#fab219",
         "text": "#241f14",
         "dots": 2,
-        "weather_icon": "🌧️",
+        "weather_icon": "☁️",
         "mood_icon": "mood-warning",
         "short_label": "普通",
         "factors": [
           {
-            "label": "天気(雨)",
-            "direction": "down",
-            "weight": -14.64
-          },
-          {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 8.56
+          },
+          {
+            "label": "天気(くもり)",
+            "direction": "down",
+            "weight": -5.86
           }
         ],
-        "factors_json": "[{\"label\": \"天気(雨)\", \"direction\": \"down\", \"weight\": -14.64}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 8.56}]",
-        "factors_text": "天気(雨)、話題のイベント・グッズ告知"
+        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 8.56}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.86}]",
+        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
       },
       {
         "date": "2026-12-22",
@@ -108,29 +38,29 @@
         "weekday": 1,
         "weekday_label": "火",
         "has_data": true,
-        "score": 51.7,
-        "grade": "warning",
-        "label": "ふつう",
-        "bg": "#fab219",
+        "score": 66.1,
+        "grade": "serious",
+        "label": "やや混み",
+        "bg": "#ec835a",
         "text": "#241f14",
-        "dots": 2,
-        "weather_icon": "☁️",
-        "mood_icon": "mood-warning",
-        "short_label": "普通",
+        "dots": 3,
+        "weather_icon": "☀️",
+        "mood_icon": "mood-serious",
+        "short_label": "混み",
         "factors": [
+          {
+            "label": "天気(晴れ)",
+            "direction": "up",
+            "weight": 8.62
+          },
           {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 7.44
-          },
-          {
-            "label": "天気(くもり)",
-            "direction": "down",
-            "weight": -5.74
           }
         ],
-        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 7.44}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.74}]",
-        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
+        "factors_json": "[{\"label\": \"天気(晴れ)\", \"direction\": \"up\", \"weight\": 8.62}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 7.44}]",
+        "factors_text": "天気(晴れ)、話題のイベント・グッズ告知"
       },
       {
         "date": "2026-12-23",
@@ -138,29 +68,29 @@
         "weekday": 2,
         "weekday_label": "水",
         "has_data": true,
-        "score": 50.7,
-        "grade": "warning",
-        "label": "ふつう",
-        "bg": "#fab219",
+        "score": 64.7,
+        "grade": "serious",
+        "label": "やや混み",
+        "bg": "#ec835a",
         "text": "#241f14",
-        "dots": 2,
-        "weather_icon": "☁️",
-        "mood_icon": "mood-warning",
-        "short_label": "普通",
+        "dots": 3,
+        "weather_icon": "☀️",
+        "mood_icon": "mood-serious",
+        "short_label": "混み",
         "factors": [
+          {
+            "label": "天気(晴れ)",
+            "direction": "up",
+            "weight": 8.44
+          },
           {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 6.28
-          },
-          {
-            "label": "天気(くもり)",
-            "direction": "down",
-            "weight": -5.63
           }
         ],
-        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 6.28}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.63}]",
-        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
+        "factors_json": "[{\"label\": \"天気(晴れ)\", \"direction\": \"up\", \"weight\": 8.44}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 6.28}]",
+        "factors_text": "天気(晴れ)、話題のイベント・グッズ告知"
       },
       {
         "date": "2026-12-24",
@@ -3501,108 +3431,88 @@
         ],
         "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -7.0}]",
         "factors_text": "週末、天気(くもり)"
-      }
-    ],
-    "TDS": [
+      },
       {
-        "date": "2026-12-19",
+        "date": "2027-04-19",
         "day": 19,
-        "weekday": 5,
-        "weekday_label": "土",
+        "weekday": 0,
+        "weekday_label": "月",
         "has_data": true,
-        "score": 72.8,
-        "grade": "serious",
-        "label": "やや混み",
-        "bg": "#ec835a",
+        "score": 45.0,
+        "grade": "warning",
+        "label": "ふつう",
+        "bg": "#fab219",
         "text": "#241f14",
-        "dots": 3,
+        "dots": 2,
         "weather_icon": "☁️",
-        "mood_icon": "mood-serious",
-        "short_label": "混み",
+        "mood_icon": "mood-warning",
+        "short_label": "普通",
         "factors": [
-          {
-            "label": "週末",
-            "direction": "up",
-            "weight": 20.0
-          },
-          {
-            "label": "話題のイベント・グッズ告知",
-            "direction": "up",
-            "weight": 10.84
-          },
           {
             "label": "天気(くもり)",
             "direction": "down",
-            "weight": -8.08
+            "weight": -5.0
           }
         ],
-        "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 10.84}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -8.08}]",
-        "factors_text": "週末、話題のイベント・グッズ告知、天気(くもり)"
+        "factors_json": "[{\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.0}]",
+        "factors_text": "天気(くもり)"
       },
       {
-        "date": "2026-12-20",
+        "date": "2027-04-20",
         "day": 20,
-        "weekday": 6,
-        "weekday_label": "日",
+        "weekday": 1,
+        "weekday_label": "火",
         "has_data": true,
-        "score": 59.8,
-        "grade": "serious",
-        "label": "やや混み",
-        "bg": "#ec835a",
+        "score": 45.0,
+        "grade": "warning",
+        "label": "ふつう",
+        "bg": "#fab219",
         "text": "#241f14",
-        "dots": 3,
-        "weather_icon": "🌧️",
-        "mood_icon": "mood-serious",
-        "short_label": "混み",
+        "dots": 2,
+        "weather_icon": "☁️",
+        "mood_icon": "mood-warning",
+        "short_label": "普通",
         "factors": [
           {
-            "label": "週末",
-            "direction": "up",
-            "weight": 20.0
-          },
-          {
-            "label": "天気(雨)",
+            "label": "天気(くもり)",
             "direction": "down",
-            "weight": -19.93
-          },
-          {
-            "label": "話題のイベント・グッズ告知",
-            "direction": "up",
-            "weight": 9.72
+            "weight": -5.0
           }
         ],
-        "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"天気(雨)\", \"direction\": \"down\", \"weight\": -19.93}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 9.72}]",
-        "factors_text": "週末、天気(雨)、話題のイベント・グッズ告知"
-      },
+        "factors_json": "[{\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.0}]",
+        "factors_text": "天気(くもり)"
+      }
+    ],
+    "TDS": [
       {
         "date": "2026-12-21",
         "day": 21,
         "weekday": 0,
         "weekday_label": "月",
         "has_data": true,
-        "score": 43.9,
+        "score": 52.7,
         "grade": "warning",
         "label": "ふつう",
         "bg": "#fab219",
         "text": "#241f14",
         "dots": 2,
-        "weather_icon": "🌧️",
+        "weather_icon": "☁️",
         "mood_icon": "mood-warning",
         "short_label": "普通",
         "factors": [
           {
-            "label": "天気(雨)",
-            "direction": "down",
-            "weight": -14.64
-          },
-          {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 8.56
+          },
+          {
+            "label": "天気(くもり)",
+            "direction": "down",
+            "weight": -5.86
           }
         ],
-        "factors_json": "[{\"label\": \"天気(雨)\", \"direction\": \"down\", \"weight\": -14.64}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 8.56}]",
-        "factors_text": "天気(雨)、話題のイベント・グッズ告知"
+        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 8.56}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.86}]",
+        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
       },
       {
         "date": "2026-12-22",
@@ -3610,29 +3520,29 @@
         "weekday": 1,
         "weekday_label": "火",
         "has_data": true,
-        "score": 51.7,
-        "grade": "warning",
-        "label": "ふつう",
-        "bg": "#fab219",
+        "score": 66.1,
+        "grade": "serious",
+        "label": "やや混み",
+        "bg": "#ec835a",
         "text": "#241f14",
-        "dots": 2,
-        "weather_icon": "☁️",
-        "mood_icon": "mood-warning",
-        "short_label": "普通",
+        "dots": 3,
+        "weather_icon": "☀️",
+        "mood_icon": "mood-serious",
+        "short_label": "混み",
         "factors": [
+          {
+            "label": "天気(晴れ)",
+            "direction": "up",
+            "weight": 8.62
+          },
           {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 7.44
-          },
-          {
-            "label": "天気(くもり)",
-            "direction": "down",
-            "weight": -5.74
           }
         ],
-        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 7.44}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.74}]",
-        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
+        "factors_json": "[{\"label\": \"天気(晴れ)\", \"direction\": \"up\", \"weight\": 8.62}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 7.44}]",
+        "factors_text": "天気(晴れ)、話題のイベント・グッズ告知"
       },
       {
         "date": "2026-12-23",
@@ -3640,29 +3550,29 @@
         "weekday": 2,
         "weekday_label": "水",
         "has_data": true,
-        "score": 50.7,
-        "grade": "warning",
-        "label": "ふつう",
-        "bg": "#fab219",
+        "score": 64.7,
+        "grade": "serious",
+        "label": "やや混み",
+        "bg": "#ec835a",
         "text": "#241f14",
-        "dots": 2,
-        "weather_icon": "☁️",
-        "mood_icon": "mood-warning",
-        "short_label": "普通",
+        "dots": 3,
+        "weather_icon": "☀️",
+        "mood_icon": "mood-serious",
+        "short_label": "混み",
         "factors": [
+          {
+            "label": "天気(晴れ)",
+            "direction": "up",
+            "weight": 8.44
+          },
           {
             "label": "話題のイベント・グッズ告知",
             "direction": "up",
             "weight": 6.28
-          },
-          {
-            "label": "天気(くもり)",
-            "direction": "down",
-            "weight": -5.63
           }
         ],
-        "factors_json": "[{\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 6.28}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.63}]",
-        "factors_text": "話題のイベント・グッズ告知、天気(くもり)"
+        "factors_json": "[{\"label\": \"天気(晴れ)\", \"direction\": \"up\", \"weight\": 8.44}, {\"label\": \"話題のイベント・グッズ告知\", \"direction\": \"up\", \"weight\": 6.28}]",
+        "factors_text": "天気(晴れ)、話題のイベント・グッズ告知"
       },
       {
         "date": "2026-12-24",
@@ -7018,6 +6928,56 @@
         ],
         "factors_json": "[{\"label\": \"週末\", \"direction\": \"up\", \"weight\": 20.0}, {\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -7.0}]",
         "factors_text": "週末、天気(くもり)"
+      },
+      {
+        "date": "2027-04-19",
+        "day": 19,
+        "weekday": 0,
+        "weekday_label": "月",
+        "has_data": true,
+        "score": 45.0,
+        "grade": "warning",
+        "label": "ふつう",
+        "bg": "#fab219",
+        "text": "#241f14",
+        "dots": 2,
+        "weather_icon": "☁️",
+        "mood_icon": "mood-warning",
+        "short_label": "普通",
+        "factors": [
+          {
+            "label": "天気(くもり)",
+            "direction": "down",
+            "weight": -5.0
+          }
+        ],
+        "factors_json": "[{\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.0}]",
+        "factors_text": "天気(くもり)"
+      },
+      {
+        "date": "2027-04-20",
+        "day": 20,
+        "weekday": 1,
+        "weekday_label": "火",
+        "has_data": true,
+        "score": 45.0,
+        "grade": "warning",
+        "label": "ふつう",
+        "bg": "#fab219",
+        "text": "#241f14",
+        "dots": 2,
+        "weather_icon": "☁️",
+        "mood_icon": "mood-warning",
+        "short_label": "普通",
+        "factors": [
+          {
+            "label": "天気(くもり)",
+            "direction": "down",
+            "weight": -5.0
+          }
+        ],
+        "factors_json": "[{\"label\": \"天気(くもり)\", \"direction\": \"down\", \"weight\": -5.0}]",
+        "factors_text": "天気(くもり)"
       }
     ]
   }
